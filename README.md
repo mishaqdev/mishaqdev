@@ -38,7 +38,7 @@ I’m **Muhammad Ishaq**, a *Cybersecurity enthusiast* and *Red Team aspirant* w
  - FSociety Trapnet : A lab based honeypot project which capture the IP, mostly used Password in brute force attack.
 
 ## 📫 Reach Me At:
-📧 Email: muhammadishaq.dev@gmail.com 
+📧 Email: roothunterx@gmail.com 
 
 
 ---
